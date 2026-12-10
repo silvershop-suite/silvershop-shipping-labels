@@ -72,13 +72,14 @@ class OrderLabelExtension extends Extension
     }
 
     /**
-     * Add a "Print packing slip" button to the order edit-form action bar via lekoala/silverstripe-cms-actions. It
-     * opens the packing slip PDF in a new tab via {@link \SilverShop\ShippingLabels\Control\ShippingLabelController}.
+     * Add a "Print packing slip" button to the order edit-form action bar, when lekoala/silverstripe-cms-actions is
+     * installed. It opens the packing slip PDF in a new tab via
+     * {@link \SilverShop\ShippingLabels\Control\ShippingLabelController}. Without that package the slip is in its tab.
      */
     public function updateCMSActions(FieldList $actions): void
     {
         $order = $this->getOwner();
-        if (!$order->isInDB()) {
+        if (!$order->isInDB() || !class_exists(CustomLink::class)) {
             return;
         }
 

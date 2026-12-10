@@ -14,7 +14,12 @@ class PackingSlipService
 {
     public function html(Order $order): string
     {
-        return (string) $order->renderWith('SilverShop\\ShippingLabels\\PackingSlip');
+        $content = PackingSlipContent::singleton();
+
+        return (string) $order->customise([
+            'PackingLines' => $content->lines($order),
+            'GiftWrapping' => $content->giftWrapping($order),
+        ])->renderWith('SilverShop\\ShippingLabels\\PackingSlip');
     }
 
     public function pdf(Order $order): string

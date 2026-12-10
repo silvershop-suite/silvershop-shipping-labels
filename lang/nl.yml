@@ -18,6 +18,23 @@ nl:
     DefaultProvider: '(shopstandaard)'
     ProviderDesc: 'Carrier-integratie waar dit label bij hoort.'
     LabelTab: 'Label'
+  SilverShop\ShippingLabels\PackingSlip:
+    TITLE: 'Pakbon'
+    FROM: 'Van'
+    SHIPTO: 'Verzenden naar'
+    PICKUP: 'Klant haalt af'
+    MOMENT: 'Gekozen tijdstip'
+    NOTE: 'Opmerking bij de bestelling'
+    GIFT: 'Dit is een cadeau'
+    GIFTTO: 'Voor'
+    GIFTFROM: 'Van'
+    GIFTMESSAGE: 'Bericht'
+    PRODUCT: 'Product'
+    QTY: 'Aantal'
+    SKU: 'SKU'
+    INCOMPLETE: 'Deze bestelling vermeldt niet alles wat in het pakket zat. Controleer de inhoud voor het inpakken.'
+    BUNDLE: 'Pakket: pak de producten hieronder. De aantallen zijn totalen.'
+    PERBUNDLE: '{count} per pakket'
   SilverShop\ShippingLabels\Provider\ManualProvider:
     Title: 'Handmatig (tracking invoeren / label uploaden)'
   SilverShop\ShippingLabels\Report\UnshippedOrdersReport:

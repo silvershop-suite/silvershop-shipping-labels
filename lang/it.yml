@@ -18,6 +18,23 @@ it:
     DefaultProvider: '(predefinito del negozio)'
     ProviderDesc: 'Integrazione corriere a cui appartiene questa etichetta.'
     LabelTab: 'Etichetta'
+  SilverShop\ShippingLabels\PackingSlip:
+    TITLE: 'Bolla di consegna'
+    FROM: 'Da'
+    SHIPTO: 'Spedire a'
+    PICKUP: 'Ritiro da parte del cliente'
+    MOMENT: 'Orario scelto'
+    NOTE: 'Nota sull''ordine'
+    GIFT: 'Questo è un regalo'
+    GIFTTO: 'Per'
+    GIFTFROM: 'Da'
+    GIFTMESSAGE: 'Messaggio'
+    PRODUCT: 'Prodotto'
+    QTY: 'Qtà'
+    SKU: 'SKU'
+    INCOMPLETE: 'Questo ordine non indica tutto ciò che era nel pacchetto. Controllare il contenuto prima di imballare.'
+    BUNDLE: 'Pacchetto: prendere i prodotti qui sotto. Le quantità sono totali.'
+    PERBUNDLE: '{count} per pacchetto'
   SilverShop\ShippingLabels\Provider\ManualProvider:
     Title: "Manuale (inserisci tracking / carica un'etichetta)"
   SilverShop\ShippingLabels\Report\UnshippedOrdersReport:

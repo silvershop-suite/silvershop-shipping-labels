@@ -28,6 +28,13 @@
         "silverstripe/sqlite3": "^4"
     },
     "suggest": {
+        "lekoala/silverstripe-cms-actions": "Adds a \"Print packing slip\" button to the order in the CMS.",
+        "silvershop-suite/click-and-collect": "Says on the packing slip that the customer picks the order up.",
+        "silvershop-suite/decimal-quantity": "Shows the quantity with its unit on the packing slip.",
+        "silvershop-suite/delivery-scheduling": "Shows the chosen time on the packing slip.",
+        "silvershop-suite/gift-wrap": "Shows the wrapping and the message on the packing slip.",
+        "silvershop-suite/personalisation": "Shows an engraving or other personal text on the packing slip.",
+        "silvershop-suite/product-bundles": "Lists the products in a bundle on the packing slip, with the totals to take (1.2 or newer).",
         "silvershop-suite/store-profile": "Central shop identity + sender address, shared with invoicing and other modules."
     },
     "extra": {

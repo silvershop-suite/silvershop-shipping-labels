@@ -18,6 +18,23 @@ fr:
     DefaultProvider: '(valeur par défaut de la boutique)'
     ProviderDesc: "Intégration transporteur à laquelle cette étiquette appartient."
     LabelTab: 'Étiquette'
+  SilverShop\ShippingLabels\PackingSlip:
+    TITLE: 'Bon de livraison'
+    FROM: 'De'
+    SHIPTO: 'Livrer à'
+    PICKUP: 'Retrait par le client'
+    MOMENT: 'Moment choisi'
+    NOTE: 'Remarque sur la commande'
+    GIFT: 'Ceci est un cadeau'
+    GIFTTO: 'Pour'
+    GIFTFROM: 'De la part de'
+    GIFTMESSAGE: 'Message'
+    PRODUCT: 'Produit'
+    QTY: 'Qté'
+    SKU: 'SKU'
+    INCOMPLETE: 'Cette commande n''indique pas tout le contenu du pack. Vérifiez le contenu avant l''emballage.'
+    BUNDLE: 'Pack : prenez les produits ci-dessous. Les quantités sont des totaux.'
+    PERBUNDLE: '{count} par pack'
   SilverShop\ShippingLabels\Provider\ManualProvider:
     Title: "Manuel (saisir le suivi / téléverser une étiquette)"
   SilverShop\ShippingLabels\Report\UnshippedOrdersReport:

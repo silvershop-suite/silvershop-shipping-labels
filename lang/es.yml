@@ -18,6 +18,23 @@ es:
     DefaultProvider: '(predeterminado de la tienda)'
     ProviderDesc: 'Integración de transportista a la que pertenece esta etiqueta.'
     LabelTab: 'Etiqueta'
+  SilverShop\ShippingLabels\PackingSlip:
+    TITLE: 'Albarán'
+    FROM: 'De'
+    SHIPTO: 'Enviar a'
+    PICKUP: 'El cliente lo recoge'
+    MOMENT: 'Momento elegido'
+    NOTE: 'Nota del pedido'
+    GIFT: 'Esto es un regalo'
+    GIFTTO: 'Para'
+    GIFTFROM: 'De'
+    GIFTMESSAGE: 'Mensaje'
+    PRODUCT: 'Producto'
+    QTY: 'Cant.'
+    SKU: 'SKU'
+    INCOMPLETE: 'Este pedido no indica todo lo que había en el paquete. Compruebe el contenido antes de embalar.'
+    BUNDLE: 'Paquete: tome los productos siguientes. Las cantidades son totales.'
+    PERBUNDLE: '{count} por paquete'
   SilverShop\ShippingLabels\Provider\ManualProvider:
     Title: 'Manual (introducir seguimiento / subir una etiqueta)'
   SilverShop\ShippingLabels\Report\UnshippedOrdersReport:

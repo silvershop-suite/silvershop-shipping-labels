@@ -18,6 +18,23 @@ de:
     DefaultProvider: '(Shop-Standard)'
     ProviderDesc: 'Carrier-Integration, zu der dieses Etikett gehört.'
     LabelTab: 'Etikett'
+  SilverShop\ShippingLabels\PackingSlip:
+    TITLE: 'Lieferschein'
+    FROM: 'Von'
+    SHIPTO: 'Lieferadresse'
+    PICKUP: 'Kunde holt ab'
+    MOMENT: 'Gewählter Zeitpunkt'
+    NOTE: 'Anmerkung zur Bestellung'
+    GIFT: 'Dies ist ein Geschenk'
+    GIFTTO: 'Für'
+    GIFTFROM: 'Von'
+    GIFTMESSAGE: 'Nachricht'
+    PRODUCT: 'Produkt'
+    QTY: 'Menge'
+    SKU: 'SKU'
+    INCOMPLETE: 'Diese Bestellung nennt nicht alles, was im Paket war. Bitte den Inhalt vor dem Packen prüfen.'
+    BUNDLE: 'Paket: die Produkte unten entnehmen. Die Mengen sind Gesamtmengen.'
+    PERBUNDLE: '{count} pro Paket'
   SilverShop\ShippingLabels\Provider\ManualProvider:
     Title: 'Manuell (Tracking eingeben / Etikett hochladen)'
   SilverShop\ShippingLabels\Report\UnshippedOrdersReport:

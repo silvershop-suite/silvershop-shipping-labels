@@ -104,4 +104,17 @@ class ShippingLabelTest extends SapphireTest
         $this->assertNotEmpty($pdf);
         $this->assertStringStartsWith('%PDF', $pdf);
     }
+
+    /**
+     * The print button needs a package that a shop may not have. The order must open in the CMS without it.
+     */
+    public function testOrderActionsWithoutCmsActions(): void
+    {
+        $order = Order::create();
+        $order->write();
+
+        $button = $order->getCMSActions()->fieldByName('printPackingSlip');
+
+        $this->assertSame(class_exists('LeKoala\\CmsActions\\CustomLink'), $button !== null);
+    }
 }

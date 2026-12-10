@@ -18,6 +18,23 @@ en:
     DefaultProvider: '(shop default)'
     ProviderDesc: 'Carrier integration this label belongs to.'
     LabelTab: 'Label'
+  SilverShop\ShippingLabels\PackingSlip:
+    TITLE: 'Packing slip'
+    FROM: 'From'
+    SHIPTO: 'Ship to'
+    PICKUP: 'Customer picks up'
+    MOMENT: 'Chosen time'
+    NOTE: 'Note with this order'
+    GIFT: 'This is a gift'
+    GIFTTO: 'To'
+    GIFTFROM: 'From'
+    GIFTMESSAGE: 'Message'
+    PRODUCT: 'Product'
+    QTY: 'Qty'
+    SKU: 'SKU'
+    INCOMPLETE: 'This order does not say everything that was in the bundle. Check the contents before packing.'
+    BUNDLE: 'Bundle: take the products below. The numbers are totals.'
+    PERBUNDLE: '{count} in each bundle'
   SilverShop\ShippingLabels\Provider\ManualProvider:
     Title: 'Manual (enter tracking / upload a label)'
   SilverShop\ShippingLabels\Report\UnshippedOrdersReport:
